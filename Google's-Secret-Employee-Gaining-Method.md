@@ -1,3 +1,3 @@
 If you had a good look around the HTML, you'd find a strange part of code.
 `<!-- REDACTED SUS URL -->`
-What is this? Well, in 2021, it was the link to Google's Secret Hiring Program `foobar`. Unfortunately now, it just redirects to [foobar.withgoogle.com,](https://foobar.withgoogle.com/), but we can assume back then it was an invite to the foobar challenge. The link is (incase you want to see) [find.foo/letsplayagame21](find.foo/letsplayagame21). The 21 at the end of the URL seems to suggest the invite may have been in use in 2021.
+What is this? Well, in 2021, it was the link to Google's Secret Hiring Program `foobar`. Unfortunately now, it just redirects to [foobar.withgoogle.com](https://foobar.withgoogle.com/), but we can assume back then it was an invite to the foobar challenge. The link is (incase you want to see) [find.foo/letsplayagame21](find.foo/letsplayagame21). The 21 at the end of the URL seems to suggest the invite may have been in use in 2021.
